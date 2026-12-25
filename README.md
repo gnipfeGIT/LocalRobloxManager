@@ -6,6 +6,14 @@ A Windows desktop account manager for organizing your Roblox accounts, launching
 
 This repository contains the application source and documentation. Generated executables, DLLs, bundled tool archives, account data, demo windows and local verification projects are excluded.
 
+## Download
+
+**[Download v0.6.1 for Windows x64](https://github.com/gnipfeGIT/LocalRobloxManager/releases/download/v0.6.1/LocalRobloxManager-0.6.1-Windows-x64.exe)**
+
+The ready-to-run download is a single self-contained EXE. You do not need to build the source or install the .NET SDK. Roblox Player and WebView2 Runtime are still required. This build is unsigned.
+
+The release EXE includes optional BES 1.7.10 with its supplied source and license. Source builds use a separately installed BES executable. See the [release notes and SHA-256 checksum](https://github.com/gnipfeGIT/LocalRobloxManager/releases/tag/v0.6.1), or browse [all releases](https://github.com/gnipfeGIT/LocalRobloxManager/releases).
+
 ## Features
 
 | Feature | What it does |
@@ -30,7 +38,7 @@ There is no manager API server, Discord RPC/integration, telemetry, password sto
 - Roblox Player installed with its normal launch protocol handler.
 - [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) for the sign-in window.
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) to build the application. The self-contained published EXE includes the .NET runtime.
-- Optional: a separately installed [Battle Encoder Shirase (BES)](https://mion.yosei.fi/BES/) for CPU reduction.
+- Optional for source builds: a separately installed [Battle Encoder Shirase (BES)](https://mion.yosei.fi/BES/) for CPU reduction. The release EXE includes it.
 
 ## Build from source
 
@@ -66,7 +74,7 @@ The application does not bundle BES in this source-only checkout. To enable CPU 
 
 ## Getting started
 
-1. Open the built application and choose **Add account**.
+1. Open the downloaded or built application and choose **Add account**.
 2. Sign in through Roblox's sign-in page and choose **Save signed-in account**. Complete any Roblox verification yourself.
 3. Use **Edit details** to organize accounts into groups and assign nicknames.
 4. Select accounts, enter a game/private-server link or choose **Follow player**, then choose **Launch selected**.
