@@ -1,3 +1,6 @@
+## AI NOTICE: YES THIS WAS FULLY WRITTEN AND CODED BY AI. NOT A SINGLE LINE OF CODE WAS HANDWRITTEN. TESTED BY HUMANS THOUGH THATS WORTH ATLEAST SOMETHING RIGHT?
+(no i dont actually condone using ai, i just want it clear)
+
 # Local Roblox Manager
 
 A Windows desktop account manager for organizing your Roblox accounts, launching multiple clients, arranging their windows, and managing per-account automation and resource settings.
